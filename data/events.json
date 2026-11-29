@@ -1,5 +1,18 @@
 [
   {
+    "id": "29710",
+    "datum_hlv": "2026-11-28",
+    "tijd_hlv": "18:50",
+    "utc": "2026-11-28T22:50:00Z",
+    "lat": 10.79,
+    "lon": -62.33,
+    "diepte_km": 26.1,
+    "mag": 3.3,
+    "plaats": "16. km al noroeste de Guiria",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/11/reporte_29710.gif",
+    "eerst_gezien": "2026-11-29"
+  },
+  {
     "id": "29709",
     "datum_hlv": "2026-11-28",
     "tijd_hlv": "16:19",
