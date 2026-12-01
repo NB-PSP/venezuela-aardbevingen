@@ -1,5 +1,44 @@
 [
   {
+    "id": "29722",
+    "datum_hlv": "2026-12-01",
+    "tijd_hlv": "11:12",
+    "utc": "2026-12-01T15:12:00Z",
+    "lat": 10.97,
+    "lon": -62.26,
+    "diepte_km": 32.2,
+    "mag": 2.9,
+    "plaats": "35. km al norte de Guiria",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29722.gif",
+    "eerst_gezien": "2026-12-01"
+  },
+  {
+    "id": "29721",
+    "datum_hlv": "2026-12-01",
+    "tijd_hlv": "07:00",
+    "utc": "2026-12-01T11:00:00Z",
+    "lat": 9.21,
+    "lon": -70.06,
+    "diepte_km": 5.2,
+    "mag": 2.9,
+    "plaats": "19. km al suroeste de Biscucuy",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29721.gif",
+    "eerst_gezien": "2026-12-01"
+  },
+  {
+    "id": "29720",
+    "datum_hlv": "2026-12-01",
+    "tijd_hlv": "04:38",
+    "utc": "2026-12-01T08:38:00Z",
+    "lat": 10.55,
+    "lon": -61.7,
+    "diepte_km": 59.1,
+    "mag": 3.3,
+    "plaats": "25. km al suroeste de Puerto Espana",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29720.gif",
+    "eerst_gezien": "2026-12-01"
+  },
+  {
     "id": "29719",
     "datum_hlv": "2026-12-01",
     "tijd_hlv": "01:01",
