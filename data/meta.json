@@ -1,8 +1,8 @@
 {
-  "laatste_controle_utc": "2026-12-01T21:58:13Z",
-  "laatste_wijziging_utc": "2026-12-01T21:58:13Z",
-  "aantal_events": 4618,
-  "nieuwste_beving_utc": "2026-12-01T15:12:00Z",
+  "laatste_controle_utc": "2026-12-02T09:01:06Z",
+  "laatste_wijziging_utc": "2026-12-02T09:01:06Z",
+  "aantal_events": 4630,
+  "nieuwste_beving_utc": "2026-12-02T07:59:00Z",
   "controle_per_maand": {
     "2026-01": {
       "funvisis_teller": 132,
@@ -71,9 +71,9 @@
       "klopt": true
     },
     "2026-12": {
-      "funvisis_teller": 5,
-      "geparsed": 5,
-      "unieke_ids": 5,
+      "funvisis_teller": 17,
+      "geparsed": 17,
+      "unieke_ids": 17,
       "klopt": true
     }
   },
