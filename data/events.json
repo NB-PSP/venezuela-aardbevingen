@@ -1,5 +1,31 @@
 [
   {
+    "id": "29755",
+    "datum_hlv": "2026-12-04",
+    "tijd_hlv": "12:41",
+    "utc": "2026-12-04T16:41:00Z",
+    "lat": 6.94,
+    "lon": -72.08,
+    "diepte_km": 8.3,
+    "mag": 2.3,
+    "plaats": "42. km al suroeste de El Nula",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29755.gif",
+    "eerst_gezien": "2026-12-04"
+  },
+  {
+    "id": "29754",
+    "datum_hlv": "2026-12-04",
+    "tijd_hlv": "11:02",
+    "utc": "2026-12-04T15:02:00Z",
+    "lat": 6.9,
+    "lon": -73.11,
+    "diepte_km": 158,
+    "mag": 2.2,
+    "plaats": "24. km al sur de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29754.gif",
+    "eerst_gezien": "2026-12-04"
+  },
+  {
     "id": "29752",
     "datum_hlv": "2026-12-04",
     "tijd_hlv": "04:33",
@@ -10,6 +36,19 @@
     "mag": 2,
     "plaats": "30. km al noreste de Curarigua",
     "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29752.gif",
+    "eerst_gezien": "2026-12-04"
+  },
+  {
+    "id": "29753",
+    "datum_hlv": "2026-12-04",
+    "tijd_hlv": "02:08",
+    "utc": "2026-12-04T06:08:00Z",
+    "lat": 9.04,
+    "lon": -70.96,
+    "diepte_km": 23.9,
+    "mag": 2.4,
+    "plaats": "16. km al sureste de Caja Seca",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29753.gif",
     "eerst_gezien": "2026-12-04"
   },
   {
