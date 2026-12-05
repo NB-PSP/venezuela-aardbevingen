@@ -1,5 +1,57 @@
 [
   {
+    "id": "29762",
+    "datum_hlv": "2026-12-05",
+    "tijd_hlv": "07:38",
+    "utc": "2026-12-05T11:38:00Z",
+    "lat": 9.68,
+    "lon": -62.08,
+    "diepte_km": 35.1,
+    "mag": 3.5,
+    "plaats": "38. km al sureste de Pedernales",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29762.gif",
+    "eerst_gezien": "2026-12-05"
+  },
+  {
+    "id": "29761",
+    "datum_hlv": "2026-12-05",
+    "tijd_hlv": "04:32",
+    "utc": "2026-12-05T08:32:00Z",
+    "lat": 9.26,
+    "lon": -69.68,
+    "diepte_km": 11,
+    "mag": 1.9,
+    "plaats": "25. km al noreste de Guanare",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29761.gif",
+    "eerst_gezien": "2026-12-05"
+  },
+  {
+    "id": "29760",
+    "datum_hlv": "2026-12-05",
+    "tijd_hlv": "04:25",
+    "utc": "2026-12-05T08:25:00Z",
+    "lat": 10.62,
+    "lon": -66.8,
+    "diepte_km": 1.8,
+    "mag": 1.5,
+    "plaats": "7. km al oeste de Naiguata",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29760.gif",
+    "eerst_gezien": "2026-12-05"
+  },
+  {
+    "id": "29759",
+    "datum_hlv": "2026-12-05",
+    "tijd_hlv": "01:55",
+    "utc": "2026-12-05T05:55:00Z",
+    "lat": 10.04,
+    "lon": -69.2,
+    "diepte_km": 5,
+    "mag": 1.9,
+    "plaats": "14. km al este de Barquisimeto",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29759.gif",
+    "eerst_gezien": "2026-12-05"
+  },
+  {
     "id": "29758",
     "datum_hlv": "2026-12-04",
     "tijd_hlv": "20:52",
