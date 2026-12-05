@@ -1,5 +1,44 @@
 [
   {
+    "id": "29758",
+    "datum_hlv": "2026-12-04",
+    "tijd_hlv": "20:52",
+    "utc": "2026-12-05T00:52:00Z",
+    "lat": 9.38,
+    "lon": -70.22,
+    "diepte_km": 32.4,
+    "mag": 2.2,
+    "plaats": "24. km al este de Trujillo",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29758.gif",
+    "eerst_gezien": "2026-12-05"
+  },
+  {
+    "id": "29757",
+    "datum_hlv": "2026-12-04",
+    "tijd_hlv": "20:46",
+    "utc": "2026-12-05T00:46:00Z",
+    "lat": 9.32,
+    "lon": -70.16,
+    "diepte_km": 5,
+    "mag": 2.2,
+    "plaats": "20. km al oeste de Biscucuy",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29757.gif",
+    "eerst_gezien": "2026-12-05"
+  },
+  {
+    "id": "29756",
+    "datum_hlv": "2026-12-04",
+    "tijd_hlv": "19:25",
+    "utc": "2026-12-04T23:25:00Z",
+    "lat": 10.63,
+    "lon": -67.5,
+    "diepte_km": 5,
+    "mag": 2,
+    "plaats": "44. km al norte de Maracay",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29756.gif",
+    "eerst_gezien": "2026-12-05"
+  },
+  {
     "id": "29755",
     "datum_hlv": "2026-12-04",
     "tijd_hlv": "12:41",
