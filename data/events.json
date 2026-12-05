@@ -1,5 +1,18 @@
 [
   {
+    "id": "29763",
+    "datum_hlv": "2026-12-05",
+    "tijd_hlv": "13:33",
+    "utc": "2026-12-05T17:33:00Z",
+    "lat": 9.69,
+    "lon": -73.21,
+    "diepte_km": 106.8,
+    "mag": 3.3,
+    "plaats": "85. km al suroeste de Machiques",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29763.gif",
+    "eerst_gezien": "2026-12-05"
+  },
+  {
     "id": "29762",
     "datum_hlv": "2026-12-05",
     "tijd_hlv": "07:38",
