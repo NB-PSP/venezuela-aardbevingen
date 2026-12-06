@@ -1,5 +1,44 @@
 [
   {
+    "id": "29779",
+    "datum_hlv": "2026-12-06",
+    "tijd_hlv": "16:51",
+    "utc": "2026-12-06T20:51:00Z",
+    "lat": 6.33,
+    "lon": -73.61,
+    "diepte_km": 111,
+    "mag": 3.5,
+    "plaats": "102. km al suroeste de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29779.gif",
+    "eerst_gezien": "2026-12-06"
+  },
+  {
+    "id": "29778",
+    "datum_hlv": "2026-12-06",
+    "tijd_hlv": "10:57",
+    "utc": "2026-12-06T14:57:00Z",
+    "lat": 10.57,
+    "lon": -66.66,
+    "diepte_km": 6.4,
+    "mag": 1.9,
+    "plaats": "10. km al noroeste de Guarenas",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29778.gif",
+    "eerst_gezien": "2026-12-06"
+  },
+  {
+    "id": "29777",
+    "datum_hlv": "2026-12-06",
+    "tijd_hlv": "10:20",
+    "utc": "2026-12-06T14:20:00Z",
+    "lat": 6.83,
+    "lon": -73.1,
+    "diepte_km": 141,
+    "mag": 3.3,
+    "plaats": "32. km al sur de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29777.gif",
+    "eerst_gezien": "2026-12-06"
+  },
+  {
     "id": "29776",
     "datum_hlv": "2026-12-06",
     "tijd_hlv": "09:54",
