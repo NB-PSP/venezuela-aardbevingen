@@ -1,5 +1,70 @@
 [
   {
+    "id": "29910",
+    "datum_hlv": "2026-12-18",
+    "tijd_hlv": "05:28",
+    "utc": "2026-12-18T09:28:00Z",
+    "lat": 6.04,
+    "lon": -72.42,
+    "diepte_km": 9.4,
+    "mag": 2.1,
+    "plaats": "142. km al sureste de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29910.gif",
+    "eerst_gezien": "2026-12-18"
+  },
+  {
+    "id": "29909",
+    "datum_hlv": "2026-12-18",
+    "tijd_hlv": "01:54",
+    "utc": "2026-12-18T05:54:00Z",
+    "lat": 6.86,
+    "lon": -73.11,
+    "diepte_km": 140.2,
+    "mag": 3.4,
+    "plaats": "27. km al sur de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29909.gif",
+    "eerst_gezien": "2026-12-18"
+  },
+  {
+    "id": "29908",
+    "datum_hlv": "2026-12-18",
+    "tijd_hlv": "01:48",
+    "utc": "2026-12-18T05:48:00Z",
+    "lat": 6.43,
+    "lon": -73.49,
+    "diepte_km": 132,
+    "mag": 2.8,
+    "plaats": "86. km al suroeste de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29908.gif",
+    "eerst_gezien": "2026-12-18"
+  },
+  {
+    "id": "29907",
+    "datum_hlv": "2026-12-18",
+    "tijd_hlv": "01:12",
+    "utc": "2026-12-18T05:12:00Z",
+    "lat": 10.59,
+    "lon": -62.4,
+    "diepte_km": 32.2,
+    "mag": 3.3,
+    "plaats": "15. km al suroeste de Guiria",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29907.gif",
+    "eerst_gezien": "2026-12-18"
+  },
+  {
+    "id": "29906",
+    "datum_hlv": "2026-12-18",
+    "tijd_hlv": "00:25",
+    "utc": "2026-12-18T04:25:00Z",
+    "lat": 10.54,
+    "lon": -67.34,
+    "diepte_km": 1.4,
+    "mag": 2.1,
+    "plaats": "34. km al norte de La Victoria",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29906.gif",
+    "eerst_gezien": "2026-12-18"
+  },
+  {
     "id": "29904",
     "datum_hlv": "2026-12-17",
     "tijd_hlv": "21:29",
@@ -36,6 +101,19 @@
     "mag": 1.9,
     "plaats": "33. km al norte de Barinitas",
     "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29902.gif",
+    "eerst_gezien": "2026-12-18"
+  },
+  {
+    "id": "29905",
+    "datum_hlv": "2026-12-17",
+    "tijd_hlv": "19:07",
+    "utc": "2026-12-17T23:07:00Z",
+    "lat": 10.18,
+    "lon": -73.2,
+    "diepte_km": 125.8,
+    "mag": 3.2,
+    "plaats": "31 km al sur de Valledupar",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29905.gif",
     "eerst_gezien": "2026-12-18"
   },
   {
