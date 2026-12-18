@@ -1,5 +1,44 @@
 [
   {
+    "id": "29904",
+    "datum_hlv": "2026-12-17",
+    "tijd_hlv": "21:29",
+    "utc": "2026-12-18T01:29:00Z",
+    "lat": 9.76,
+    "lon": -73.24,
+    "diepte_km": 122.1,
+    "mag": 2.7,
+    "plaats": "78. km al sur de Valledupar",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29904.gif",
+    "eerst_gezien": "2026-12-18"
+  },
+  {
+    "id": "29903",
+    "datum_hlv": "2026-12-17",
+    "tijd_hlv": "20:59",
+    "utc": "2026-12-18T00:59:00Z",
+    "lat": 6.85,
+    "lon": -73.14,
+    "diepte_km": 153,
+    "mag": 3.4,
+    "plaats": "29. km al sur de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29903.gif",
+    "eerst_gezien": "2026-12-18"
+  },
+  {
+    "id": "29902",
+    "datum_hlv": "2026-12-17",
+    "tijd_hlv": "19:38",
+    "utc": "2026-12-17T23:38:00Z",
+    "lat": 9.05,
+    "lon": -70.42,
+    "diepte_km": 13.4,
+    "mag": 1.9,
+    "plaats": "33. km al norte de Barinitas",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29902.gif",
+    "eerst_gezien": "2026-12-18"
+  },
+  {
     "id": "29901",
     "datum_hlv": "2026-12-17",
     "tijd_hlv": "13:44",
