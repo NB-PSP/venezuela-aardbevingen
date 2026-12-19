@@ -1,5 +1,57 @@
 [
   {
+    "id": "29931",
+    "datum_hlv": "2026-12-19",
+    "tijd_hlv": "15:12",
+    "utc": "2026-12-19T19:12:00Z",
+    "lat": 10.52,
+    "lon": -67.06,
+    "diepte_km": 4.8,
+    "mag": 1.5,
+    "plaats": "16. km al oeste de Caracas",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29931.gif",
+    "eerst_gezien": "2026-12-19"
+  },
+  {
+    "id": "29929",
+    "datum_hlv": "2026-12-19",
+    "tijd_hlv": "14:55",
+    "utc": "2026-12-19T18:55:00Z",
+    "lat": 7.89,
+    "lon": -72.12,
+    "diepte_km": 4.5,
+    "mag": 2.8,
+    "plaats": "18. km al noreste de San Cristobal",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29929.gif",
+    "eerst_gezien": "2026-12-19"
+  },
+  {
+    "id": "29932",
+    "datum_hlv": "2026-12-19",
+    "tijd_hlv": "14:24",
+    "utc": "2026-12-19T18:24:00Z",
+    "lat": 6.79,
+    "lon": -73.13,
+    "diepte_km": 148,
+    "mag": 3.3,
+    "plaats": "36. km al sur de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29932.gif",
+    "eerst_gezien": "2026-12-19"
+  },
+  {
+    "id": "29928",
+    "datum_hlv": "2026-12-19",
+    "tijd_hlv": "13:32",
+    "utc": "2026-12-19T17:32:00Z",
+    "lat": 9.89,
+    "lon": -73.15,
+    "diepte_km": 5,
+    "mag": 2.6,
+    "plaats": "64. km al sur de Valledupar",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29928.gif",
+    "eerst_gezien": "2026-12-19"
+  },
+  {
     "id": "29927",
     "datum_hlv": "2026-12-19",
     "tijd_hlv": "11:04",
