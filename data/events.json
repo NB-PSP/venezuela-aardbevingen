@@ -1,5 +1,18 @@
 [
   {
+    "id": "29917",
+    "datum_hlv": "2026-12-18",
+    "tijd_hlv": "20:49",
+    "utc": "2026-12-19T00:49:00Z",
+    "lat": 6.86,
+    "lon": -73.1,
+    "diepte_km": 146,
+    "mag": 2.9,
+    "plaats": "28. km al sur de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29917.gif",
+    "eerst_gezien": "2026-12-19"
+  },
+  {
     "id": "29916",
     "datum_hlv": "2026-12-18",
     "tijd_hlv": "15:33",
