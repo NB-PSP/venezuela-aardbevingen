@@ -1,5 +1,44 @@
 [
   {
+    "id": "29927",
+    "datum_hlv": "2026-12-19",
+    "tijd_hlv": "11:04",
+    "utc": "2026-12-19T15:04:00Z",
+    "lat": 6.9,
+    "lon": -73.2,
+    "diepte_km": 138,
+    "mag": 2.4,
+    "plaats": "25. km al suroeste de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29927.gif",
+    "eerst_gezien": "2026-12-19"
+  },
+  {
+    "id": "29926",
+    "datum_hlv": "2026-12-19",
+    "tijd_hlv": "07:17",
+    "utc": "2026-12-19T11:17:00Z",
+    "lat": 10.24,
+    "lon": -70.04,
+    "diepte_km": 4,
+    "mag": 2.3,
+    "plaats": "8. km al noreste de Carora",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29926.gif",
+    "eerst_gezien": "2026-12-19"
+  },
+  {
+    "id": "29925",
+    "datum_hlv": "2026-12-19",
+    "tijd_hlv": "06:51",
+    "utc": "2026-12-19T10:51:00Z",
+    "lat": 7.06,
+    "lon": -71.87,
+    "diepte_km": 6.2,
+    "mag": 2.3,
+    "plaats": "25. km al sur de El Nula",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29925.gif",
+    "eerst_gezien": "2026-12-19"
+  },
+  {
     "id": "29924",
     "datum_hlv": "2026-12-19",
     "tijd_hlv": "03:58",
