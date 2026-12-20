@@ -1,5 +1,31 @@
 [
   {
+    "id": "29934",
+    "datum_hlv": "2026-12-19",
+    "tijd_hlv": "21:22",
+    "utc": "2026-12-20T01:22:00Z",
+    "lat": 10.57,
+    "lon": -62.47,
+    "diepte_km": 29.5,
+    "mag": 3.8,
+    "plaats": "12. km al este de Irapa",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29934.gif",
+    "eerst_gezien": "2026-12-20"
+  },
+  {
+    "id": "29933",
+    "datum_hlv": "2026-12-19",
+    "tijd_hlv": "16:54",
+    "utc": "2026-12-19T20:54:00Z",
+    "lat": 6.99,
+    "lon": -71.83,
+    "diepte_km": 21.9,
+    "mag": 2.9,
+    "plaats": "34. km al sureste de El Nula",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29933.gif",
+    "eerst_gezien": "2026-12-20"
+  },
+  {
     "id": "29931",
     "datum_hlv": "2026-12-19",
     "tijd_hlv": "15:12",
