@@ -1,5 +1,44 @@
 [
   {
+    "id": "29942",
+    "datum_hlv": "2026-12-20",
+    "tijd_hlv": "20:50",
+    "utc": "2026-12-21T00:50:00Z",
+    "lat": 9.39,
+    "lon": -61.34,
+    "diepte_km": 35.1,
+    "mag": 3.1,
+    "plaats": "86. km al noreste de Tucupita",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29942.gif",
+    "eerst_gezien": "2026-12-21"
+  },
+  {
+    "id": "29941",
+    "datum_hlv": "2026-12-20",
+    "tijd_hlv": "20:23",
+    "utc": "2026-12-21T00:23:00Z",
+    "lat": 8.85,
+    "lon": -71.17,
+    "diepte_km": 3.9,
+    "mag": 3.3,
+    "plaats": "29. km al norte de Merida",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29941.gif",
+    "eerst_gezien": "2026-12-21"
+  },
+  {
+    "id": "29940",
+    "datum_hlv": "2026-12-20",
+    "tijd_hlv": "19:09",
+    "utc": "2026-12-20T23:09:00Z",
+    "lat": 10.33,
+    "lon": -62.48,
+    "diepte_km": 13.9,
+    "mag": 3.1,
+    "plaats": "30. km al sureste de Irapa",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29940.gif",
+    "eerst_gezien": "2026-12-21"
+  },
+  {
     "id": "29939",
     "datum_hlv": "2026-12-20",
     "tijd_hlv": "10:11",
