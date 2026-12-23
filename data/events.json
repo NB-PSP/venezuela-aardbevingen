@@ -1,5 +1,44 @@
 [
   {
+    "id": "29975",
+    "datum_hlv": "2026-12-23",
+    "tijd_hlv": "06:47",
+    "utc": "2026-12-23T10:47:00Z",
+    "lat": 6.82,
+    "lon": -73.07,
+    "diepte_km": 149,
+    "mag": 3.3,
+    "plaats": "32. km al sur de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29975.gif",
+    "eerst_gezien": "2026-12-23"
+  },
+  {
+    "id": "29974",
+    "datum_hlv": "2026-12-23",
+    "tijd_hlv": "04:23",
+    "utc": "2026-12-23T08:23:00Z",
+    "lat": 10.12,
+    "lon": -67.29,
+    "diepte_km": 1.6,
+    "mag": 1.9,
+    "plaats": "13. km al sureste de La Victoria",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29974.gif",
+    "eerst_gezien": "2026-12-23"
+  },
+  {
+    "id": "29973",
+    "datum_hlv": "2026-12-23",
+    "tijd_hlv": "02:23",
+    "utc": "2026-12-23T06:23:00Z",
+    "lat": 11.3,
+    "lon": -61.1,
+    "diepte_km": 15.1,
+    "mag": 2.4,
+    "plaats": "43. km al oeste de Scarborough, Tobago",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29973.gif",
+    "eerst_gezien": "2026-12-23"
+  },
+  {
     "id": "29972",
     "datum_hlv": "2026-12-22",
     "tijd_hlv": "22:25",
