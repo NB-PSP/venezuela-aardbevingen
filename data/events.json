@@ -1,5 +1,31 @@
 [
   {
+    "id": "29977",
+    "datum_hlv": "2026-12-23",
+    "tijd_hlv": "15:47",
+    "utc": "2026-12-23T19:47:00Z",
+    "lat": 12.23,
+    "lon": -69.93,
+    "diepte_km": 25.7,
+    "mag": 3.2,
+    "plaats": "9. km al noreste de Cabo San Roman",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29977.gif",
+    "eerst_gezien": "2026-12-23"
+  },
+  {
+    "id": "29976",
+    "datum_hlv": "2026-12-23",
+    "tijd_hlv": "15:28",
+    "utc": "2026-12-23T19:28:00Z",
+    "lat": 9.67,
+    "lon": -70.62,
+    "diepte_km": 5,
+    "mag": 2.3,
+    "plaats": "34. km al norte de Isnotu",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29976.gif",
+    "eerst_gezien": "2026-12-23"
+  },
+  {
     "id": "29975",
     "datum_hlv": "2026-12-23",
     "tijd_hlv": "06:47",
