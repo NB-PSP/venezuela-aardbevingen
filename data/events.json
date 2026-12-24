@@ -1,5 +1,18 @@
 [
   {
+    "id": "29978",
+    "datum_hlv": "2026-12-23",
+    "tijd_hlv": "18:59",
+    "utc": "2026-12-23T22:59:00Z",
+    "lat": 9.74,
+    "lon": -70.62,
+    "diepte_km": 9.5,
+    "mag": 2.2,
+    "plaats": "42. km al norte de Isnotu",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29978.gif",
+    "eerst_gezien": "2026-12-24"
+  },
+  {
     "id": "29977",
     "datum_hlv": "2026-12-23",
     "tijd_hlv": "15:47",
