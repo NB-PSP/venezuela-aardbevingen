@@ -1,5 +1,44 @@
 [
   {
+    "id": "29986",
+    "datum_hlv": "2026-12-24",
+    "tijd_hlv": "17:40",
+    "utc": "2026-12-24T21:40:00Z",
+    "lat": 6.8,
+    "lon": -73.15,
+    "diepte_km": 151,
+    "mag": 3.6,
+    "plaats": "35. km al sur de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29986.gif",
+    "eerst_gezien": "2026-12-24"
+  },
+  {
+    "id": "29985",
+    "datum_hlv": "2026-12-24",
+    "tijd_hlv": "14:47",
+    "utc": "2026-12-24T18:47:00Z",
+    "lat": 11.7,
+    "lon": -66.04,
+    "diepte_km": 22.2,
+    "mag": 2.9,
+    "plaats": "81. km al este de Isla los Roques",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29985.gif",
+    "eerst_gezien": "2026-12-24"
+  },
+  {
+    "id": "29984",
+    "datum_hlv": "2026-12-24",
+    "tijd_hlv": "08:30",
+    "utc": "2026-12-24T12:30:00Z",
+    "lat": 10.19,
+    "lon": -67.34,
+    "diepte_km": 13.3,
+    "mag": 1.7,
+    "plaats": "4. km al sur de La Victoria",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29984.gif",
+    "eerst_gezien": "2026-12-24"
+  },
+  {
     "id": "29983",
     "datum_hlv": "2026-12-24",
     "tijd_hlv": "07:40",
