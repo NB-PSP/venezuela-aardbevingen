@@ -1,5 +1,44 @@
 [
   {
+    "id": "29993",
+    "datum_hlv": "2026-12-25",
+    "tijd_hlv": "14:21",
+    "utc": "2026-12-25T18:21:00Z",
+    "lat": 11.73,
+    "lon": -61.76,
+    "diepte_km": 102.7,
+    "mag": 3.3,
+    "plaats": "42. km al sur de Granada",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29993.gif",
+    "eerst_gezien": "2026-12-25"
+  },
+  {
+    "id": "29992",
+    "datum_hlv": "2026-12-25",
+    "tijd_hlv": "11:35",
+    "utc": "2026-12-25T15:35:00Z",
+    "lat": 11.35,
+    "lon": -71.98,
+    "diepte_km": 5.5,
+    "mag": 2.8,
+    "plaats": "2. km al suroeste de Paraguaipoa",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29992.gif",
+    "eerst_gezien": "2026-12-25"
+  },
+  {
+    "id": "29991",
+    "datum_hlv": "2026-12-25",
+    "tijd_hlv": "10:30",
+    "utc": "2026-12-25T14:30:00Z",
+    "lat": 10.64,
+    "lon": -67.26,
+    "diepte_km": 1.6,
+    "mag": 1.7,
+    "plaats": "37. km al oeste de La Guaira",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29991.gif",
+    "eerst_gezien": "2026-12-25"
+  },
+  {
     "id": "29990",
     "datum_hlv": "2026-12-25",
     "tijd_hlv": "05:03",
