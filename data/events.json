@@ -1,5 +1,18 @@
 [
   {
+    "id": "29987",
+    "datum_hlv": "2026-12-24",
+    "tijd_hlv": "19:32",
+    "utc": "2026-12-24T23:32:00Z",
+    "lat": 11.54,
+    "lon": -64.62,
+    "diepte_km": 29.4,
+    "mag": 3.1,
+    "plaats": "33. km al sur de Isla la Blanquilla",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29987.gif",
+    "eerst_gezien": "2026-12-25"
+  },
+  {
     "id": "29986",
     "datum_hlv": "2026-12-24",
     "tijd_hlv": "17:40",
