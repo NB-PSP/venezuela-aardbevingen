@@ -1,5 +1,44 @@
 [
   {
+    "id": "29990",
+    "datum_hlv": "2026-12-25",
+    "tijd_hlv": "05:03",
+    "utc": "2026-12-25T09:03:00Z",
+    "lat": 7.03,
+    "lon": -71.68,
+    "diepte_km": 6.5,
+    "mag": 2.5,
+    "plaats": "39. km al sureste de El Nula",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29990.gif",
+    "eerst_gezien": "2026-12-25"
+  },
+  {
+    "id": "29989",
+    "datum_hlv": "2026-12-25",
+    "tijd_hlv": "02:12",
+    "utc": "2026-12-25T06:12:00Z",
+    "lat": 6.8,
+    "lon": -73.18,
+    "diepte_km": 156.5,
+    "mag": 3.1,
+    "plaats": "35. km al sur de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29989.gif",
+    "eerst_gezien": "2026-12-25"
+  },
+  {
+    "id": "29988",
+    "datum_hlv": "2026-12-25",
+    "tijd_hlv": "00:14",
+    "utc": "2026-12-25T04:14:00Z",
+    "lat": 10.76,
+    "lon": -65.03,
+    "diepte_km": 68.1,
+    "mag": 3,
+    "plaats": "37. km al sureste de Isla la Tortuga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29988.gif",
+    "eerst_gezien": "2026-12-25"
+  },
+  {
     "id": "29987",
     "datum_hlv": "2026-12-24",
     "tijd_hlv": "19:32",
