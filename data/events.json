@@ -1,5 +1,31 @@
 [
   {
+    "id": "29995",
+    "datum_hlv": "2026-12-26",
+    "tijd_hlv": "05:31",
+    "utc": "2026-12-26T09:31:00Z",
+    "lat": 9.54,
+    "lon": -72.62,
+    "diepte_km": 23.8,
+    "mag": 2.3,
+    "plaats": "59. km al sur de Machiques",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29995.gif",
+    "eerst_gezien": "2026-12-26"
+  },
+  {
+    "id": "29994",
+    "datum_hlv": "2026-12-25",
+    "tijd_hlv": "23:40",
+    "utc": "2026-12-26T03:40:00Z",
+    "lat": 10.79,
+    "lon": -62.36,
+    "diepte_km": 30.9,
+    "mag": 3.1,
+    "plaats": "17. km al noroeste de Guiria",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_29994.gif",
+    "eerst_gezien": "2026-12-26"
+  },
+  {
     "id": "29993",
     "datum_hlv": "2026-12-25",
     "tijd_hlv": "14:21",
