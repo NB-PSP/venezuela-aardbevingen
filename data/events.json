@@ -1,5 +1,57 @@
 [
   {
+    "id": "30006",
+    "datum_hlv": "2026-12-27",
+    "tijd_hlv": "14:50",
+    "utc": "2026-12-27T18:50:00Z",
+    "lat": 9.47,
+    "lon": -63.4,
+    "diepte_km": 5,
+    "mag": 2.5,
+    "plaats": "37. km al este de Aguasay",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30006.gif",
+    "eerst_gezien": "2026-12-27"
+  },
+  {
+    "id": "30005",
+    "datum_hlv": "2026-12-27",
+    "tijd_hlv": "14:21",
+    "utc": "2026-12-27T18:21:00Z",
+    "lat": 9.47,
+    "lon": -70.82,
+    "diepte_km": 5,
+    "mag": 2.3,
+    "plaats": "17. km al noroeste de Isnotu",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30005.gif",
+    "eerst_gezien": "2026-12-27"
+  },
+  {
+    "id": "30004",
+    "datum_hlv": "2026-12-27",
+    "tijd_hlv": "09:43",
+    "utc": "2026-12-27T13:43:00Z",
+    "lat": 10.43,
+    "lon": -71.36,
+    "diepte_km": 25.2,
+    "mag": 2.6,
+    "plaats": "10. km al noreste de Cabimas",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30004.gif",
+    "eerst_gezien": "2026-12-27"
+  },
+  {
+    "id": "30003",
+    "datum_hlv": "2026-12-27",
+    "tijd_hlv": "09:29",
+    "utc": "2026-12-27T13:29:00Z",
+    "lat": 13.57,
+    "lon": -60.4,
+    "diepte_km": 5,
+    "mag": 2.9,
+    "plaats": "103. km al noroeste de Barbados",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30003.gif",
+    "eerst_gezien": "2026-12-27"
+  },
+  {
     "id": "30002",
     "datum_hlv": "2026-12-27",
     "tijd_hlv": "07:00",
