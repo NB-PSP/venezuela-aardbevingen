@@ -1,5 +1,31 @@
 [
   {
+    "id": "30014",
+    "datum_hlv": "2026-12-28",
+    "tijd_hlv": "03:28",
+    "utc": "2026-12-28T07:28:00Z",
+    "lat": 9.1,
+    "lon": -70.01,
+    "diepte_km": 10.4,
+    "mag": 2,
+    "plaats": "29. km al sur de Biscucuy",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30014.gif",
+    "eerst_gezien": "2026-12-28"
+  },
+  {
+    "id": "30013",
+    "datum_hlv": "2026-12-28",
+    "tijd_hlv": "00:04",
+    "utc": "2026-12-28T04:04:00Z",
+    "lat": 6.8,
+    "lon": -73.14,
+    "diepte_km": 158.9,
+    "mag": 3.3,
+    "plaats": "35. km al sur de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30013.gif",
+    "eerst_gezien": "2026-12-28"
+  },
+  {
     "id": "30012",
     "datum_hlv": "2026-12-27",
     "tijd_hlv": "22:28",
