@@ -1,5 +1,44 @@
 [
   {
+    "id": "30017",
+    "datum_hlv": "2026-12-28",
+    "tijd_hlv": "15:29",
+    "utc": "2026-12-28T19:29:00Z",
+    "lat": 10.81,
+    "lon": -62.61,
+    "diepte_km": 27.6,
+    "mag": 3,
+    "plaats": "25. km al norte de Irapa",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30017.gif",
+    "eerst_gezien": "2026-12-29"
+  },
+  {
+    "id": "30016",
+    "datum_hlv": "2026-12-28",
+    "tijd_hlv": "13:02",
+    "utc": "2026-12-28T17:02:00Z",
+    "lat": 6.92,
+    "lon": -72.91,
+    "diepte_km": 152,
+    "mag": 3.1,
+    "plaats": "32. km al sureste de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30016.gif",
+    "eerst_gezien": "2026-12-29"
+  },
+  {
+    "id": "30015",
+    "datum_hlv": "2026-12-28",
+    "tijd_hlv": "11:12",
+    "utc": "2026-12-28T15:12:00Z",
+    "lat": 9.45,
+    "lon": -69.47,
+    "diepte_km": 18.8,
+    "mag": 2.5,
+    "plaats": "33. km al suroeste de Acarigua",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30015.gif",
+    "eerst_gezien": "2026-12-29"
+  },
+  {
     "id": "30014",
     "datum_hlv": "2026-12-28",
     "tijd_hlv": "03:28",
