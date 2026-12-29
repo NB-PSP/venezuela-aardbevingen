@@ -1,5 +1,44 @@
 [
   {
+    "id": "30030",
+    "datum_hlv": "2026-12-29",
+    "tijd_hlv": "17:53",
+    "utc": "2026-12-29T21:53:00Z",
+    "lat": 12.31,
+    "lon": -64.27,
+    "diepte_km": 35.3,
+    "mag": 3.5,
+    "plaats": "64. km al noreste de Isla la Blanquilla",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30030.gif",
+    "eerst_gezien": "2026-12-29"
+  },
+  {
+    "id": "30029",
+    "datum_hlv": "2026-12-29",
+    "tijd_hlv": "13:17",
+    "utc": "2026-12-29T17:17:00Z",
+    "lat": 9.76,
+    "lon": -69.07,
+    "diepte_km": 35.3,
+    "mag": 2.4,
+    "plaats": "27. km al noreste de Acarigua",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30029.gif",
+    "eerst_gezien": "2026-12-29"
+  },
+  {
+    "id": "30028",
+    "datum_hlv": "2026-12-29",
+    "tijd_hlv": "11:34",
+    "utc": "2026-12-29T15:34:00Z",
+    "lat": 10.19,
+    "lon": -67.32,
+    "diepte_km": 15.7,
+    "mag": 1.6,
+    "plaats": "5. km al sur de La Victoria",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30028.gif",
+    "eerst_gezien": "2026-12-29"
+  },
+  {
     "id": "30027",
     "datum_hlv": "2026-12-29",
     "tijd_hlv": "09:03",
