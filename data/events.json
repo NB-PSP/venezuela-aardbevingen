@@ -1,5 +1,57 @@
 [
   {
+    "id": "30027",
+    "datum_hlv": "2026-12-29",
+    "tijd_hlv": "09:03",
+    "utc": "2026-12-29T13:03:00Z",
+    "lat": 10.61,
+    "lon": -66.75,
+    "diepte_km": 6.7,
+    "mag": 1.9,
+    "plaats": "2. km al suroeste de Naiguata",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30027.gif",
+    "eerst_gezien": "2026-12-29"
+  },
+  {
+    "id": "30026",
+    "datum_hlv": "2026-12-29",
+    "tijd_hlv": "08:49",
+    "utc": "2026-12-29T12:49:00Z",
+    "lat": 9.98,
+    "lon": -70.72,
+    "diepte_km": 2.5,
+    "mag": 2.6,
+    "plaats": "44. km al este de Bachaquero",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30026.gif",
+    "eerst_gezien": "2026-12-29"
+  },
+  {
+    "id": "30025",
+    "datum_hlv": "2026-12-29",
+    "tijd_hlv": "05:03",
+    "utc": "2026-12-29T09:03:00Z",
+    "lat": 6.82,
+    "lon": -73.17,
+    "diepte_km": 149,
+    "mag": 3,
+    "plaats": "32. km al sur de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30025.gif",
+    "eerst_gezien": "2026-12-29"
+  },
+  {
+    "id": "30024",
+    "datum_hlv": "2026-12-29",
+    "tijd_hlv": "04:50",
+    "utc": "2026-12-29T08:50:00Z",
+    "lat": 6.8,
+    "lon": -73.16,
+    "diepte_km": 153,
+    "mag": 4.5,
+    "plaats": "35. km al sur de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30024.gif",
+    "eerst_gezien": "2026-12-29"
+  },
+  {
     "id": "30023",
     "datum_hlv": "2026-12-29",
     "tijd_hlv": "04:28",
