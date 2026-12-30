@@ -1,5 +1,18 @@
 [
   {
+    "id": "30031",
+    "datum_hlv": "2026-12-29",
+    "tijd_hlv": "21:46",
+    "utc": "2026-12-30T01:46:00Z",
+    "lat": 10.61,
+    "lon": -66.64,
+    "diepte_km": 3.1,
+    "mag": 1.9,
+    "plaats": "8. km al oeste de Los Caracas",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30031.gif",
+    "eerst_gezien": "2026-12-30"
+  },
+  {
     "id": "30030",
     "datum_hlv": "2026-12-29",
     "tijd_hlv": "17:53",
