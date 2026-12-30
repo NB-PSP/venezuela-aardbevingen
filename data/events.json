@@ -1,5 +1,57 @@
 [
   {
+    "id": "30038",
+    "datum_hlv": "2026-12-30",
+    "tijd_hlv": "14:55",
+    "utc": "2026-12-30T18:55:00Z",
+    "lat": 6.79,
+    "lon": -73.14,
+    "diepte_km": 159,
+    "mag": 3.5,
+    "plaats": "36. km al sur de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30038.gif",
+    "eerst_gezien": "2026-12-30"
+  },
+  {
+    "id": "30037",
+    "datum_hlv": "2026-12-30",
+    "tijd_hlv": "13:55",
+    "utc": "2026-12-30T17:55:00Z",
+    "lat": 10.79,
+    "lon": -67.75,
+    "diepte_km": 16.1,
+    "mag": 2,
+    "plaats": "45. km al noreste de Moron",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30037.gif",
+    "eerst_gezien": "2026-12-30"
+  },
+  {
+    "id": "30036",
+    "datum_hlv": "2026-12-30",
+    "tijd_hlv": "13:02",
+    "utc": "2026-12-30T17:02:00Z",
+    "lat": 10.65,
+    "lon": -66.78,
+    "diepte_km": 6.1,
+    "mag": 1.8,
+    "plaats": "5. km al noroeste de Naiguata",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30036.gif",
+    "eerst_gezien": "2026-12-30"
+  },
+  {
+    "id": "30035",
+    "datum_hlv": "2026-12-30",
+    "tijd_hlv": "11:05",
+    "utc": "2026-12-30T15:05:00Z",
+    "lat": 8.02,
+    "lon": -69.94,
+    "diepte_km": 6.3,
+    "mag": 2.2,
+    "plaats": "67. km al oeste de Bruzual",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30035.gif",
+    "eerst_gezien": "2026-12-30"
+  },
+  {
     "id": "30034",
     "datum_hlv": "2026-12-30",
     "tijd_hlv": "08:11",
