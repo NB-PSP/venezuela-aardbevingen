@@ -1,5 +1,31 @@
 [
   {
+    "id": "30034",
+    "datum_hlv": "2026-12-30",
+    "tijd_hlv": "08:11",
+    "utc": "2026-12-30T12:11:00Z",
+    "lat": 7.06,
+    "lon": -73.16,
+    "diepte_km": 128.6,
+    "mag": 3.3,
+    "plaats": "7. km al suroeste de Bucaramanga",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30034.gif",
+    "eerst_gezien": "2026-12-30"
+  },
+  {
+    "id": "30033",
+    "datum_hlv": "2026-12-30",
+    "tijd_hlv": "06:18",
+    "utc": "2026-12-30T10:18:00Z",
+    "lat": 11.2,
+    "lon": -62.02,
+    "diepte_km": 24,
+    "mag": 2.9,
+    "plaats": "58. km al norte de Macuro",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30033.gif",
+    "eerst_gezien": "2026-12-30"
+  },
+  {
     "id": "30032",
     "datum_hlv": "2026-12-30",
     "tijd_hlv": "00:08",
