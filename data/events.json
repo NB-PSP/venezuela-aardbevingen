@@ -1,5 +1,31 @@
 [
   {
+    "id": "30049",
+    "datum_hlv": "2026-12-31",
+    "tijd_hlv": "17:22",
+    "utc": "2026-12-31T21:22:00Z",
+    "lat": 9.72,
+    "lon": -62.94,
+    "diepte_km": 5,
+    "mag": 3.3,
+    "plaats": "27. km al este de Maturin",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30049.gif",
+    "eerst_gezien": "2026-12-31"
+  },
+  {
+    "id": "30048",
+    "datum_hlv": "2026-12-31",
+    "tijd_hlv": "13:52",
+    "utc": "2026-12-31T17:52:00Z",
+    "lat": 8.73,
+    "lon": -74,
+    "diepte_km": 29.7,
+    "mag": 3.4,
+    "plaats": "166. km al oeste de Casigua",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2026/12/reporte_30048.gif",
+    "eerst_gezien": "2026-12-31"
+  },
+  {
     "id": "30047",
     "datum_hlv": "2026-12-31",
     "tijd_hlv": "08:34",
