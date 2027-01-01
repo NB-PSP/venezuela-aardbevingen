@@ -1,5 +1,18 @@
 [
   {
+    "id": "30052",
+    "datum_hlv": "2027-01-01",
+    "tijd_hlv": "02:21",
+    "utc": "2027-01-01T06:21:00Z",
+    "lat": 10.56,
+    "lon": -62.57,
+    "diepte_km": 34.2,
+    "mag": 3.2,
+    "plaats": "3. km al sureste de Irapa",
+    "rapport": "http://www.funvisis.gob.ve/old/images/reportes/2027/01/reporte_30052.gif",
+    "eerst_gezien": "2027-01-01"
+  },
+  {
     "id": "30051",
     "datum_hlv": "2026-12-31",
     "tijd_hlv": "23:05",
